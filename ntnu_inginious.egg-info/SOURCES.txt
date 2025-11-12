@@ -1,0 +1,11 @@
+MANIFEST.in
+setup.py
+ntnu_inginious/__init__.py
+ntnu_inginious/fixes.py
+ntnu_inginious/ldap_auth_multiple.py
+ntnu_inginious.egg-info/PKG-INFO
+ntnu_inginious.egg-info/SOURCES.txt
+ntnu_inginious.egg-info/dependency_links.txt
+ntnu_inginious.egg-info/not-zip-safe
+ntnu_inginious.egg-info/top_level.txt
+ntnu_inginious/static/fixes.js

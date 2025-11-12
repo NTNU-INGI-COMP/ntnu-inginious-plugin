@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: ntnu_inginious
+Version: 0.2
+Summary: Package containing patched LDAP auth module for NTNU system
+Home-page: https://algdat.idi.ntnu.no
+Author: Algdat team
+Author-email: algdat.idi.ntnu.no
+License: AGPL
+Dynamic: author
+Dynamic: author-email
+Dynamic: home-page
+Dynamic: license
+Dynamic: summary
